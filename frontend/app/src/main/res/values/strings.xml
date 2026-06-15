@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">FitGenius</string>
+    <string name="tagline">Every Move Makes You Better</string>
+    <string name="calibrating">AI SYSTEMS CALIBRATING</string>
+    <string name="get_started">Get Started</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Continue your journey toward elite performance.</string>
+    <string name="email_hint">EMAIL ADDRESS</string>
+    <string name="password_hint">PASSWORD</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Login →</string>
+    <string name="or_continue">OR CONTINUE WITH</string>
+    <string name="google_continue">Continue with Google</string>
+    <string name="create_account">New to FitGenius? Create an account</string>
+    <string name="verify_email">Verify Your Email</string>
+    <string name="otp_subtitle">Enter the 6-digit verification code sent\nto your email</string>
+    <string name="verify_button">Verify →</string>
+    <string name="resend_otp">Didn\'t receive the code? Resend OTP</string>
+    <string name="change_email">Change email address</string>
+    <string name="agent_name">Agent 1</string>
+    <string name="agent_title">AI PERFORMANCE SPECIALIST</string>
+    <string name="ringing_status">Ringing Always Ready for Answers</string>
+    <string name="tap_to_speak">TAP TO SPEAK</string>
+    <string name="type_message">Type a message...</string>
+</resources>

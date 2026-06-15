@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#F4F6FA</color>
+    <color name="cyan">#0091EA</color>
+    <color name="dark_gray">#E8EDF4</color>
+    <color name="text_secondary">#757575</color>
+    <color name="otp_box_bg">#FFFFFF</color>
+    <color name="bg_dark_purple">#F4F6FA</color>
+    <color name="bg_gradient_start">#E3F2FD</color>
+    <color name="bg_gradient_end">#F4F6FA</color>
+    <color name="neon_cyan">#0277BD</color>
+    <color name="neon_blue">#1565C0</color>
+    <color name="neon_pink">#E91E63</color>
+    <color name="neon_purple">#6A1B9A</color>
+    <color name="neon_orange">#E65100</color>
+    <color name="glass_bg">#FFFFFFFF</color>
+    <color name="glass_border">#1A000000</color>
+    <color name="glass_border_light">#0D000000</color>
+    <color name="glass_bg_dark">#F0F4F8</color>
+    <color name="text_primary">#1A237E</color>
+</resources>

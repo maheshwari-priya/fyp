@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="60dp"
+    android:viewportWidth="120.0"
+    android:viewportHeight="60.0">
+    <!-- Outer Pink Ring Arc (bottom-centered semicircle/crescent) -->
+    <path
+        android:strokeWidth="6"
+        android:strokeColor="@color/neon_pink"
+        android:strokeLineCap="round"
+        android:pathData="M 20,55 A 40,40 0 0,1 100,55" />
+    
+    <!-- Middle Cyan Ring Arc -->
+    <path
+        android:strokeWidth="6"
+        android:strokeColor="@color/neon_cyan"
+        android:strokeLineCap="round"
+        android:pathData="M 32,55 A 28,28 0 0,1 88,55" />
+
+    <!-- Inner Purple Ring Arc -->
+    <path
+        android:strokeWidth="6"
+        android:strokeColor="@color/neon_purple"
+        android:strokeLineCap="round"
+        android:pathData="M 44,55 A 16,16 0 0,1 76,55" />
+</vector>

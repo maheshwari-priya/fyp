@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "729284886471",
+    "project_id": "fitgenius-fdcb4",
+    "storage_bucket": "fitgenius-fdcb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729284886471:android:5f3db53402d637c8f4e3e2",
+        "android_client_info": {
+          "package_name": "com.example.fyp_fitgenius"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "729284886471-g27mjktl1m5v03pcqj20cib7r72rgept.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE9l6bssivhyyE9mzvBBONOLBqJw1x7G4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "729284886471-g27mjktl1m5v03pcqj20cib7r72rgept.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
